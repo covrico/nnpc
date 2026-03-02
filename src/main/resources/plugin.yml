@@ -1,0 +1,8 @@
+name: NNPC
+version: '1.0.0'
+main: yaluv.nnpc.NNPC
+api-version: '1.21'
+author: yaluv
+description: Blocks pie chart debug sampling to prevent base finding.
+depend:
+  - ProtocolLib
